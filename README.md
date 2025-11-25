@@ -8,6 +8,7 @@ A web-based application designed to simplify legal document analysis. Users can 
 - **🔍 Document Classification**: Automatically categorize documents into legal types such as court orders, contracts, notices, etc.
 - **💬 Interactive Chat**: Engage with an AI-powered assistant to ask questions related to your uploaded document.
 - **⚖️ General Legal Chat**: Get answers to general legal queries without uploading a document.
+
 - **📝 Professional Draft Generation**: Generate legally formatted response drafts (letters, notices, and agreements) in Word format.
 - **📂 PDF Viewer**: View and navigate uploaded PDFs directly within the application.
 - **📄 Summary Export**: Download analyzed document summaries as a PDF for easy reference.
